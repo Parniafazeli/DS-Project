@@ -1,0 +1,70 @@
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfoInputs.cache
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfo.cs
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.csproj.CoreCompileInputs.cache
+C:\Users\elitebook 840 G6\Documents\dsproject1\bin\Debug\net9.0\dsproject1.exe
+C:\Users\elitebook 840 G6\Documents\dsproject1\bin\Debug\net9.0\dsproject1.deps.json
+C:\Users\elitebook 840 G6\Documents\dsproject1\bin\Debug\net9.0\dsproject1.runtimeconfig.json
+C:\Users\elitebook 840 G6\Documents\dsproject1\bin\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject1\bin\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\refint\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\dsproject1.genruntimeconfig.cache
+C:\Users\elitebook 840 G6\Documents\dsproject1\obj\Debug\net9.0\ref\dsproject1.dll
+C:\Users\Asus\Desktop\TestDs\dsproject1\bin\Debug\net9.0\dsproject1.exe
+C:\Users\Asus\Desktop\TestDs\dsproject1\bin\Debug\net9.0\dsproject1.deps.json
+C:\Users\Asus\Desktop\TestDs\dsproject1\bin\Debug\net9.0\dsproject1.runtimeconfig.json
+C:\Users\Asus\Desktop\TestDs\dsproject1\bin\Debug\net9.0\dsproject1.dll
+C:\Users\Asus\Desktop\TestDs\dsproject1\bin\Debug\net9.0\dsproject1.pdb
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfo.cs
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.dll
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\refint\dsproject1.dll
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.pdb
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\dsproject1.genruntimeconfig.cache
+C:\Users\Asus\Desktop\TestDs\dsproject1\obj\Debug\net9.0\ref\dsproject1.dll
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\bin\Debug\net9.0\dsproject1.exe
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\bin\Debug\net9.0\dsproject1.deps.json
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\bin\Debug\net9.0\dsproject1.runtimeconfig.json
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\bin\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\bin\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfoInputs.cache
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.AssemblyInfo.cs
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.csproj.CoreCompileInputs.cache
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\refint\dsproject1.dll
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\dsproject1.genruntimeconfig.cache
+C:\Users\elitebook 840 G6\Downloads\dsproject1\dsproject1\obj\Debug\net9.0\ref\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject\bin\Debug\net9.0\dsproject1.exe
+C:\Users\elitebook 840 G6\Documents\dsproject\bin\Debug\net9.0\dsproject1.deps.json
+C:\Users\elitebook 840 G6\Documents\dsproject\bin\Debug\net9.0\dsproject1.runtimeconfig.json
+C:\Users\elitebook 840 G6\Documents\dsproject\bin\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject\bin\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.AssemblyInfoInputs.cache
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.AssemblyInfo.cs
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.csproj.CoreCompileInputs.cache
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\refint\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\dsproject1.genruntimeconfig.cache
+C:\Users\elitebook 840 G6\Documents\dsproject\obj\Debug\net9.0\ref\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\bin\Debug\net9.0\dsproject1.exe
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\bin\Debug\net9.0\dsproject1.deps.json
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\bin\Debug\net9.0\dsproject1.runtimeconfig.json
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\bin\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\bin\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.AssemblyInfoInputs.cache
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.AssemblyInfo.cs
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.csproj.CoreCompileInputs.cache
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\refint\dsproject1.dll
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.pdb
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\dsproject1.genruntimeconfig.cache
+C:\Users\elitebook 840 G6\Documents\ترم3\dsproject\obj\Debug\net9.0\ref\dsproject1.dll
